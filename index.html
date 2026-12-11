@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Dietective | Ingredient Files</title>
+<meta name="description" content="Uncovering what's inside your food, and what it does to your body.">
+<meta property="og:title" content="The Dietective | Ingredient Files">
+<meta property="og:description" content="Uncovering what's inside your food, and what it does to your body.">
+<meta property="og:image" content="https://thedietective.com/logo.png">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#ffffff;--soft:#f6f2f2;--red:#BE1C30;--text:#1b1b1f;--muted:#5f6068;--line:#e6dede}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:'Montserrat',system-ui,sans-serif;line-height:1.7;font-size:16px}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  header{padding:16px 0;border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .brand{font-family:'Anton',sans-serif;letter-spacing:2px;font-size:22px;color:var(--red)}
+  nav a{margin-left:18px;color:var(--muted);font-weight:600;font-size:14px}
+  nav a:hover{color:var(--red)}
+  .hero{text-align:center;padding:48px 0 36px}
+  .hero img{width:min(440px,92%)}
+  .hero h1{font-size:clamp(24px,5.5vw,38px);font-weight:800;line-height:1.25;margin:22px 0 12px}
+  .hero p{color:var(--muted);max-width:560px;margin:0 auto 26px}
+  .btn{display:inline-block;background:var(--red);color:#fff;font-weight:700;padding:13px 30px;border-radius:8px;transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  section{padding:40px 0}
+  h2{font-family:'Anton',sans-serif;font-weight:400;font-size:30px;letter-spacing:1px;text-transform:uppercase}
+  h2::after{content:"";display:block;width:56px;height:4px;background:var(--red);margin-top:8px;border-radius:2px}
+  .lead{color:var(--muted);margin:14px 0 24px}
+  .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .card{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .card .n{font-family:'Anton',sans-serif;color:var(--red);font-size:30px}
+  .card h3{font-size:17px;margin:2px 0 4px}
+  .card p{color:var(--muted);font-size:15px}
+  .soon{border:2px dashed var(--red);background:#fff;text-align:center}
+  .soon h3{color:var(--red)}
+  .links{display:flex;flex-wrap:wrap;gap:12px}
+  .links a{border:2px solid var(--red);color:var(--red);padding:10px 22px;border-radius:8px;font-weight:700;transition:background .15s,color .15s}
+  .links a:hover{background:var(--red);color:#fff}
+  footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="#" class="brand">THE DIETECTIVE</a>
+    <nav><a href="#about">About</a><a href="#method">Method</a><a href="#files">Files</a><a href="#follow">Follow</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <img src="logo.png" alt="The Dietective - Ingredient Files">
+    <h1>Uncovering what's inside your food, and what it does to your body.</h1>
+    <p>Science-based breakdowns of the ingredients in the food we buy and eat every day, explained in plain language.</p>
+    <a class="btn" href="#follow">Follow the Investigation</a>
+  </div>
+
+  <section id="about">
+    <h2>What is The Dietective?</h2>
+    <p class="lead">A channel that investigates food ingredients such as sweeteners, preservatives, oils and additives, and explains their effects on the body using scientific evidence instead of rumors.</p>
+  </section>
+
+  <section id="method">
+    <h2>How we investigate</h2>
+    <div class="grid">
+      <div class="card"><div class="n">01</div><h3>Pick the ingredient</h3><p>We take an ingredient found in popular products and read the label.</p></div>
+      <div class="card"><div class="n">02</div><h3>Check the evidence</h3><p>We go back to studies and trusted scientific sources.</p></div>
+      <div class="card"><div class="n">03</div><h3>Explain the verdict</h3><p>We explain what it does in the body, in simple terms.</p></div>
+    </div>
+  </section>
+
+  <section id="files">
+    <h2>Ingredient Files</h2>
+    <p class="lead">New case files will appear here.</p>
+    <div class="grid">
+      <div class="card soon"><h3>Coming soon</h3><p>File #001 is on its way</p></div>
+      <div class="card soon"><h3>Coming soon</h3><p>File #002 is on its way</p></div>
+    </div>
+  </section>
+
+  <section id="follow">
+    <h2>Follow us</h2>
+    <p class="lead">Find us on:</p>
+    <div class="links">
+      <a href="#" target="_blank" rel="noopener">YouTube</a>
+      <a href="#" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" target="_blank" rel="noopener">TikTok</a>
+      <a href="#" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 The Dietective. Content is for general information only and does not replace advice from a doctor or dietitian.</div>
+</footer>
+</body>
+</html>
